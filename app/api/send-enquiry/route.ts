@@ -1,10 +1,16 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+// Created lazily so the build doesn't fail when RESEND_API_KEY isn't set at build time
+function getResend() {
+    const key = process.env.RESEND_API_KEY;
+    if (!key) throw new Error('RESEND_API_KEY is not configured');
+    return new Resend(key);
+}
 
 export async function POST(request: Request) {
     try {
+        const resend = getResend();
         const body = await request.json();
         const {
             title,
