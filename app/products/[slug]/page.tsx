@@ -7,6 +7,9 @@ import ProductInfo from "./ProductInfo";
 import { getDb } from "@/libs/mongodb";
 import { isSaleActive, getDisplayPrice } from "@/libs/productUtils";
 
+// Cache product pages for 5 min (price/stock stay reasonably fresh, far fewer function runs)
+export const revalidate = 300;
+
 interface ProductPageProps {
   params: Promise<{
     slug: string;
