@@ -1,0 +1,10 @@
+# House of Almas
+
+> House of Almas is a fine jewelry brand focused on unique designs, bespoke pieces and high-quality materials. Products are sold online.
+
+## Pages
+- [Home](https://houseofalmas.co/)
+- [All products](https://houseofalmas.co/category/all)
+- [About](https://houseofalmas.co/about)
+
+Product pages live under `/products/<slug>` and categories under `/category/<slug>`; both are listed in the [sitemap](https://houseofalmas.co/sitemap.xml).

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import JsonLd from "@/components/JsonLd";
+import { SITE_URL } from "@/lib/seo";
 
 // import MetaPixel from "@/app/components/MetaPixel";
 import { CartProvider } from "@/contexts/CartContext";
@@ -57,6 +59,9 @@ const montserrat = Montserrat({
 
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
+  twitter: { card: "summary_large_image" },
   title: "House of Almas | Fine jewelry & Bespoke Designs",
   description:
     "Fine jewelry brand focused on unique designs and high-quality materials.",
@@ -88,6 +93,7 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${playfairDisplay.variable} ${dancingScript.variable} ${lora.variable} ${namdhinggo.variable} ${montserrat.variable} antialiased`}
       >
+        <JsonLd />
         {/* Meta Pixel must be inside body */}
         {/* <MetaPixel /> */}
 

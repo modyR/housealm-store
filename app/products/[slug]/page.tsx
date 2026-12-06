@@ -34,7 +34,7 @@ export async function generateMetadata({
       : '/placeholder.svg';
 
     return {
-      title: `${product.title} | MAZE`,
+      title: `${product.title} | House of Almas`,
       description: product.description || '',
       openGraph: {
         title: product.title,
@@ -45,7 +45,7 @@ export async function generateMetadata({
   } catch (error) {
     console.error('Error generating metadata:', error);
     return {
-      title: "Product | MAZE",
+      title: "Product | House of Almas",
     };
   }
 }
