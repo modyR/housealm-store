@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 import { getDb } from "@/libs/mongodb";
 
-// Rebuilt at most once an hour so new products/categories show up automatically
-export const revalidate = 3600;
+// Cached for 24h to keep Vercel function/CPU usage minimal
+export const revalidate = 86400;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
