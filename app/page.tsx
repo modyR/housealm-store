@@ -3,7 +3,6 @@ import Hero from "@/components/Hero";
 import FeaturedProducts from "@/components/FeaturedProducts";
 import Footer from "@/components/Footer";
 import ShopNow from "@/components/ShopNow";
-import CommunityGrid from "@/components/Community/CommunityGrid";
 import Categories from "@/components/Categories";
 export default function Home() {
   return (
@@ -13,7 +12,6 @@ export default function Home() {
         <Hero />
         <FeaturedProducts />
         <ShopNow />
-        <CommunityGrid />
         <Categories />
       </main>
       <Footer />

@@ -121,7 +121,7 @@ export default function Navbar() {
         y: isNavbarHidden ? -120 : 0
       }}
       transition={{ duration: 0.3, ease: "easeInOut" }}
-      className={`border-t-[5px] border-[#5B3A82] sticky top-0 left-0 w-full z-50 transition-all duration-300 bg-white shadow-sm ${isNavbarHidden ? 'pointer-events-none' : ''}`}
+      className={`border-t-[5px] border-[#000000] sticky top-0 left-0 w-full z-50 transition-all duration-300 bg-white shadow-sm ${isNavbarHidden ? 'pointer-events-none' : ''}`}
     >
       {/* Announcement Bar Removed */}
 
@@ -147,16 +147,16 @@ export default function Navbar() {
         <div className="flex items-center gap-6">
           <button
             aria-label="Search"
-            className="text-[#5B3A82] hover:opacity-70 transition-opacity"
+            className="text-[#000000] hover:opacity-70 transition-opacity"
             onClick={() => setIsSearchOpen(true)}
           >
             <Search size={22} strokeWidth={1.5} />
           </button>
 
-          <div className="h-4 w-[1px] bg-[#5B3A82]/20 mx-1 hidden md:block"></div>
+          <div className="h-4 w-[1px] bg-[#000000]/20 mx-1 hidden md:block"></div>
 
           <button
-            className="flex items-center gap-3 text-[#5B3A82] hover:opacity-70 transition-opacity group"
+            className="flex items-center gap-3 text-[#000000] hover:opacity-70 transition-opacity group"
             aria-label="Toggle menu"
             onClick={() => setMenuOpen((s) => !s)}
           >
@@ -212,7 +212,7 @@ export default function Navbar() {
                   {/* Close (X) icon aligned right */}
                   <button
                     onClick={() => setMenuOpen(false)}
-                    className="p-2 text-neutral-700 hover:text-[#5B3A82] transition-colors duration-300 ease-[0.22,0.61,0.36,1]"
+                    className="p-2 text-neutral-700 hover:text-[#000000] transition-colors duration-300 ease-[0.22,0.61,0.36,1]"
                     aria-label="Close menu"
                   >
                     <svg
@@ -256,7 +256,7 @@ export default function Navbar() {
                           onClick={() => setMenuOpen(false)}
                           className="flex items-center justify-between min-h-[48px] py-6 group"
                         >
-                          <span className="text-[15px] font-light tracking-[0.28em] uppercase text-neutral-800 group-hover:text-[#5B3A82] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#5B3A82] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
+                          <span className="text-[15px] font-light tracking-[0.28em] uppercase text-neutral-800 group-hover:text-[#000000] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#000000] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
                             {category.name.toUpperCase()}
                           </span>
                           <svg
@@ -265,7 +265,7 @@ export default function Navbar() {
                             viewBox="0 0 24 24"
                             strokeWidth={1.5}
                             stroke="currentColor"
-                            className="w-4 h-4 text-neutral-400 group-hover:text-[#5B3A82] transition-colors duration-300 ease-[0.22,0.61,0.36,1]"
+                            className="w-4 h-4 text-neutral-400 group-hover:text-[#000000] transition-colors duration-300 ease-[0.22,0.61,0.36,1]"
                           >
                             <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
                           </svg>
@@ -289,7 +289,7 @@ export default function Navbar() {
                         onClick={() => setMenuOpen(false)}
                         className="flex items-center justify-between min-h-[48px] py-6 group"
                       >
-                        <span className="text-[15px] font-light tracking-[0.28em] uppercase text-neutral-800 group-hover:text-[#5B3A82] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#5B3A82] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
+                        <span className="text-[15px] font-light tracking-[0.28em] uppercase text-neutral-800 group-hover:text-[#000000] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#000000] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
                           ABOUT US
                         </span>
                         <svg
@@ -298,7 +298,7 @@ export default function Navbar() {
                           viewBox="0 0 24 24"
                           strokeWidth={1.5}
                           stroke="currentColor"
-                          className="w-4 h-4 text-neutral-400 group-hover:text-[#5B3A82] transition-colors duration-300 ease-[0.22,0.61,0.36,1]"
+                          className="w-4 h-4 text-neutral-400 group-hover:text-[#000000] transition-colors duration-300 ease-[0.22,0.61,0.36,1]"
                         >
                           <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
                         </svg>
@@ -311,7 +311,7 @@ export default function Navbar() {
                     <Link
                       href="/cart"
                       onClick={() => setMenuOpen(false)}
-                      className="block w-full bg-[#5B3A82] text-center py-3 font-bold text-white text-[13px] tracking-[0.3em] uppercase hover:opacity-85 transition-opacity duration-300 ease-[0.22,0.61,0.36,1] min-h-[48px] flex items-center justify-center"
+                      className="block w-full bg-[#000000] text-center py-3 font-bold text-white text-[13px] tracking-[0.3em] uppercase hover:opacity-85 transition-opacity duration-300 ease-[0.22,0.61,0.36,1] min-h-[48px] flex items-center justify-center"
                     >
                       VIEW CART
                     </Link>
@@ -348,8 +348,8 @@ export default function Navbar() {
                         onClick={() => setMenuOpen(false)}
                         className="flex items-center gap-3 min-h-[48px] py-6 group"
                       >
-                        <SiWhatsapp className="h-4 w-4 text-neutral-400 opacity-40 group-hover:opacity-100 group-hover:text-[#5B3A82] transition-all duration-300 ease-[0.22,0.61,0.36,1]" />
-                        <span className="text-[13px] font-light tracking-[0.25em] uppercase text-neutral-800 group-hover:text-[#5B3A82] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#5B3A82] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
+                        <SiWhatsapp className="h-4 w-4 text-neutral-400 opacity-40 group-hover:opacity-100 group-hover:text-[#000000] transition-all duration-300 ease-[0.22,0.61,0.36,1]" />
+                        <span className="text-[13px] font-light tracking-[0.25em] uppercase text-neutral-800 group-hover:text-[#000000] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#000000] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
                           WhatsApp Contact
                         </span>
                       </a>
@@ -370,8 +370,8 @@ export default function Navbar() {
                         onClick={() => setMenuOpen(false)}
                         className="flex items-center gap-3 min-h-[48px] py-6 group"
                       >
-                        <Phone className="h-4 w-4 text-neutral-400 opacity-40 group-hover:opacity-100 group-hover:text-[#5B3A82] transition-all duration-300 ease-[0.22,0.61,0.36,1]" />
-                        <span className="text-[13px] font-light tracking-[0.25em] uppercase text-neutral-800 group-hover:text-[#5B3A82] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#5B3A82] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
+                        <Phone className="h-4 w-4 text-neutral-400 opacity-40 group-hover:opacity-100 group-hover:text-[#000000] transition-all duration-300 ease-[0.22,0.61,0.36,1]" />
+                        <span className="text-[13px] font-light tracking-[0.25em] uppercase text-neutral-800 group-hover:text-[#000000] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#000000] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
                           +971501916610
                         </span>
                       </a>
@@ -394,8 +394,8 @@ export default function Navbar() {
                         onClick={() => setMenuOpen(false)}
                         className="flex items-center gap-3 min-h-[48px] py-6 group"
                       >
-                        <Instagram className="h-4 w-4 text-neutral-400 opacity-40 group-hover:opacity-100 group-hover:text-[#5B3A82] transition-all duration-300 ease-[0.22,0.61,0.36,1]" />
-                        <span className="text-[13px] font-light tracking-[0.25em] uppercase text-neutral-800 group-hover:text-[#5B3A82] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#5B3A82] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
+                        <Instagram className="h-4 w-4 text-neutral-400 opacity-40 group-hover:opacity-100 group-hover:text-[#000000] transition-all duration-300 ease-[0.22,0.61,0.36,1]" />
+                        <span className="text-[13px] font-light tracking-[0.25em] uppercase text-neutral-800 group-hover:text-[#000000] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#000000] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
                           Instagram
                         </span>
                       </Link>
@@ -418,8 +418,8 @@ export default function Navbar() {
                         onClick={() => setMenuOpen(false)}
                         className="flex items-center gap-3 min-h-[48px] py-6 group"
                       >
-                        <Facebook className="h-4 w-4 text-neutral-400 opacity-40 group-hover:opacity-100 group-hover:text-[#5B3A82] transition-all duration-300 ease-[0.22,0.61,0.36,1]" />
-                        <span className="text-[13px] font-light tracking-[0.25em] uppercase text-neutral-800 group-hover:text-[#5B3A82] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#5B3A82] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
+                        <Facebook className="h-4 w-4 text-neutral-400 opacity-40 group-hover:opacity-100 group-hover:text-[#000000] transition-all duration-300 ease-[0.22,0.61,0.36,1]" />
+                        <span className="text-[13px] font-light tracking-[0.25em] uppercase text-neutral-800 group-hover:text-[#000000] transition-colors duration-300 ease-[0.22,0.61,0.36,1] relative inline-block after:absolute after:bottom-[-2px] after:left-0 after:h-[0.5px] after:w-0 after:bg-[#000000] after:transition-all after:duration-300 after:ease-[0.22,0.61,0.36,1] group-hover:after:w-full">
                           Facebook
                         </span>
                       </Link>

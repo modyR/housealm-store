@@ -23,7 +23,7 @@ export default function Hero() {
   const [isPlaying, setIsPlaying] = useState(true);
   const sectionRef = useRef<HTMLDivElement | null>(null);
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start end", "end start"] });
-  const bgScale = useTransform(scrollYProgress, [0, 1], [1.05, 1]);
+  const bgScale = useTransform(scrollYProgress, [0, 1], [1.02, 1]);
 
   useEffect(() => {
     const fetchHeroImages = async () => {
@@ -64,7 +64,7 @@ export default function Hero() {
   const currentHero = heroImages[current];
 
   return (
-    <section ref={sectionRef} className="relative flex min-h-[100svh] items-end justify-center md:justify-start overflow-hidden bg-neutral-900">
+    <section ref={sectionRef} className="relative flex min-h-[100svh] lg:min-h-[640px] lg:h-[88vh] lg:max-h-[960px] items-end justify-center md:justify-start overflow-hidden bg-neutral-900">
       {/* Background Slideshow - Clean Single Layer */}
       <motion.div style={{ scale: bgScale }} className="absolute inset-0 z-0">
         {images.map((src, idx) => (
@@ -83,10 +83,10 @@ export default function Hero() {
               loading={idx < 2 ? undefined : "lazy"}
               unoptimized={src.startsWith('http')}
               sizes="100vw"
-              className="absolute inset-0 h-full w-full object-cover"
+              className="absolute inset-0 h-full w-full object-cover object-center lg:object-[center_22%]"
             />
-            {/* Very subtle dark overlay for minimal text protection */}
-            <div className="absolute inset-0 bg-black/10" />
+            {/* Soft bottom gradient keeps the headline readable on large screens */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/5 to-transparent" />
           </motion.div>
         ))}
       </motion.div>
@@ -120,7 +120,7 @@ export default function Hero() {
             href="/category/all"
             className="inline-flex items-center justify-center rounded-full px-6 py-2.5 sm:px-8 sm:py-4 text-[13px] sm:text-base font-normal transition-all duration-300 hover:scale-105"
             style={{
-              backgroundColor: currentHero?.buttonColor || "#5B3A82",
+              backgroundColor: currentHero?.buttonColor || "#000000",
               color: currentHero?.buttonTextColor || "#ffffff",
               boxShadow: "0 4px 20px rgba(0,0,0,0.3)"
             }}

@@ -55,7 +55,7 @@ export default function ShopNow() {
 
         <Link
           href="/category/all"
-          className="bg-[#9F8AB2] hover:bg-[#8A72A1] text-white text-lg font-medium px-10 py-3 rounded-full shadow-lg transition-transform duration-300 hover:scale-105"
+          className="bg-[#737373] hover:bg-[#525252] text-white text-lg font-medium px-10 py-3 rounded-full shadow-lg transition-transform duration-300 hover:scale-105"
         >
           Shop Now!
         </Link>
